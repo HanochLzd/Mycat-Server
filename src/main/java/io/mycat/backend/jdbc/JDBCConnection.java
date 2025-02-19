@@ -74,9 +74,9 @@ public class JDBCConnection implements BackendConnection {
 
 	private volatile int sqlSelectLimit = -1;
 	private boolean fromSlaveDB;
-	
-	
-	
+
+
+
 	public NIOProcessor getProcessor() {
         return processor;
     }
@@ -113,7 +113,7 @@ public class JDBCConnection implements BackendConnection {
 			if(processor!=null){
 			    processor.removeConnection(this);
 			}
-			
+
 		} catch (SQLException e) {
 		}
 
@@ -128,7 +128,7 @@ public class JDBCConnection implements BackendConnection {
 	public void setId(long id) {
         this.id = id;
     }
-	
+
 	public JDBCDatasource getPool() {
         return pool;
     }
@@ -426,11 +426,11 @@ public class JDBCConnection implements BackendConnection {
 			stmt = con.createStatement();
 			int count = stmt.executeUpdate(sql,Statement.RETURN_GENERATED_KEYS);
 			long lastInsertId = 0;
-			if("mysql".equalsIgnoreCase(getDbType())) {
+			if("mysql".equalsIgnoreCase(getDbType()) || "postgresql".equalsIgnoreCase(getDbType())) {
 				ResultSet generatedKeys = stmt.getGeneratedKeys();
 				if (generatedKeys != null){
 					ResultSetMetaData metaData = generatedKeys.getMetaData();
-					if (metaData.getColumnCount() == 1){
+					if (metaData.getColumnCount() != 0){
 						lastInsertId = (generatedKeys.next() ? generatedKeys.getLong(1) : 0L);
 					}
 				}
@@ -975,7 +975,7 @@ public class JDBCConnection implements BackendConnection {
 	@Override
 	public void discardClose(String reason) {
 		// TODO Auto-generated method stub
-		
+
 	}
 
 	@Override
@@ -985,7 +985,7 @@ public class JDBCConnection implements BackendConnection {
 		} catch (UnsupportedEncodingException e) {
 			e.printStackTrace();
 			LOGGER.debug("UnsupportedEncodingException :"+ e.getMessage());
-		}		
+		}
 	}
 
 	@Override

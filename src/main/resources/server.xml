@@ -107,28 +107,11 @@
 	</firewall>
 	-->
 
-	<user name="root" defaultAccount="true">
-		<property name="password">123456</property>
-		<property name="schemas">TESTDB</property>
-		<property name="defaultSchema">TESTDB</property>
-		<!--No MyCAT Database selected 错误前会尝试使用该schema作为schema，不设置则为null,报错 -->
-		
-		<!-- 表级 DML 权限设置 -->
-		<!-- 		
-		<privileges check="false">
-			<schema name="TESTDB" dml="0110" >
-				<table name="tb01" dml="0000"></table>
-				<table name="tb02" dml="1111"></table>
-			</schema>
-		</privileges>		
-		 -->
-	</user>
 
-	<user name="user">
-		<property name="password">user</property>
-		<property name="schemas">TESTDB</property>
-		<property name="readOnly">true</property>
-		<property name="defaultSchema">TESTDB</property>
+	<user name="metaverse">
+		<property name="password">St666888.</property>
+		<property name="schemas">metaverse_meeting</property>
+		<property name="defaultSchema">metaverse_meeting</property>
 	</user>
 
 </mycat:server>
