@@ -65,6 +65,8 @@ public class DmInsertSqlConverter implements DmSqlHandler {
 
 
     /**
+     * duplicateKeyUpdate
+     *
      * @param mySqlInsertStatement mySqlInsertStatement
      * @param schemaConfig         config
      * @return

@@ -1,5 +1,5 @@
-BuildTime  2025-01-03 07:08:21
-GitVersion   8cf883b18e46fbd233734c6713178c3474397bfb
+BuildTime  2026-10-28 02:53:27
+GitVersion   72044c90199224f75aa5bbedb70f8453abdb4b2e
 MavenVersion 1.6.7.6-release
 GitUrl https://github.com/MyCATApache/Mycat-Server.git
 MyCatSite http://www.mycat.org.cn

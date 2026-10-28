@@ -9,7 +9,7 @@ import com.alibaba.druid.sql.parser.SQLStatementParser;
 import io.mycat.route.parser.druid.MycatStatementParser;
 import io.mycat.server.parser.ServerParse;
 import io.mycat.sqlengine.mpp.LoadData;
-import org.apache.commons.lang.StringUtils;
+import org.apache.commons.lang3.StringUtils;
 import org.slf4j.Logger; import org.slf4j.LoggerFactory;
 
 import io.mycat.MycatServer;
